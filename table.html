@@ -1,0 +1,76 @@
+<html>
+    <head>
+        <title>box</title>
+        <style>
+            body{
+                font-family: Arial, Helvetica, sans-serif;
+                background-color:rgb(249, 246, 243);
+            }
+            h1{
+                color: blue;
+                text-align: center;
+            }
+            table{
+                border:2px solid;
+                border-collapse: collapse;
+            }
+            th{
+                background-color: blue;
+                color: rgb(5, 26, 44);
+                border:2px solid;
+            }
+            .student-table th,
+            .student-table td{
+                border:2px solid;
+                padding:10px;
+            }
+            .student-table tbody tr:nth-child(even){
+                background-color: antiquewhite;
+            }            
+            .student-table tbody tr:nth-child(odd){
+                background-color: blueviolet;
+            }
+            .student-table tbody tr:hover{
+                background-color:brown;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>STUDENT DETAILS</h1>
+        <table class="student-table">
+            <thead>
+                <tr>
+                    <th>ID</th>
+                    <TH>NAME</TH>
+                    <TH>CLASS</TH>
+                    <TH>AGE</TH>
+                    <TH>GRADE</TH>
+                </tr>
+            </thead>
+            <TBODY>
+                <tr>
+                    <td>1</td>
+                    <td>rahul</td>
+                    <td>10</td>
+                    <td>15</td>
+                    <td>b</td>
+                </tr>
+                <tr>
+                    <td>2</td>
+                    <td>aisha</td>
+                    <td>10</td>
+                    <td>20</td>
+                    <td>c</td>
+                </tr>
+                <tr>
+                    <td>3</td>
+                    <td>thanu</td>
+                    <td>10</td>
+                    <td>14</td>
+                    <td>a</td>
+                </tr>
+            </TBODY>
+        </table>
+
+    </body>
+</html>

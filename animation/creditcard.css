@@ -1,0 +1,97 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+body{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:#dcecf9;
+}
+
+.card{
+    width:450px;
+    height:280px;
+    background:#000;
+    color:white;
+    border-radius:25px;
+    padding:25px;
+    box-shadow:0 8px 20px rgba(0,0,0,0.3);
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.top{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+}
+
+.mastercard{
+    display:flex;
+    position:relative;
+    width:60px;
+}
+
+.mastercard span{
+    width:35px;
+    height:35px;
+    border-radius:50%;
+}
+
+.red{
+    background:red;
+}
+
+.orange{
+    background:orange;
+    margin-left:-10px;
+    opacity:0.8;
+}
+
+.top h2{
+    flex:1;
+    margin-left:15px;
+    font-size:18px;
+    font-weight:500;
+}
+
+.chip{
+    width:60px;
+    height:45px;
+    background:gold;
+    border-radius:8px;
+}
+
+.middle p{
+    font-size:18px;
+    margin-bottom:10px;
+}
+
+.middle h1{
+    font-size:32px;
+    letter-spacing:3px;
+    font-weight:400;
+}
+
+.bottom{
+    display:flex;
+    justify-content:space-between;
+    align-items:flex-end;
+}
+
+.bottom p{
+    font-size:14px;
+    color:#ccc;
+    margin-bottom:5px;
+}
+
+.bottom h3{
+    font-size:24px;
+    font-weight:400;
+}

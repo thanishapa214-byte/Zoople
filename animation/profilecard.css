@@ -1,0 +1,145 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #71b7e6, #9b59b6);
+}
+
+/* Card Container */
+.profile-card {
+  width: 320px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  text-align: center;
+}
+
+/* Card Header (Blue Top Area) */
+.card-header {
+  background: #4070f4;
+  height: 110px;
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+/* Profile Image */
+.image-container {
+  position: absolute;
+  bottom: -45px;
+  height: 90px;
+  width: 90px;
+  background: #fff;
+  padding: 4px;
+  border-radius: 50%;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 3px solid #4070f4;
+}
+
+/* Card Body Content */
+.card-body {
+  padding: 60px 20px 20px 20px;
+}
+
+.name {
+  font-size: 20px;
+  font-weight: 600;
+  color: #333;
+}
+
+.title {
+  font-size: 13px;
+  font-weight: 400;
+  color: #666;
+  margin-top: 4px;
+}
+
+/* Social Media Icons */
+.social-links {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+  margin: 20px 0;
+}
+
+.icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 32px;
+  width: 32px;
+  color: #fff;
+  border-radius: 50%;
+  text-decoration: none;
+  font-size: 14px;
+  transition: opacity 0.2s ease;
+}
+
+.icon:hover {
+  opacity: 0.85;
+}
+
+.facebook { background: #3b5998; }
+.twitter { background: #1da1f2; }
+.instagram { background: #e1306c; }
+.youtube { background: #ff0000; }
+
+/* Buttons */
+.action-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn {
+  padding: 10px 24px;
+  border: none;
+  border-radius: 25px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  color: #fff;
+  background: #4070f4;
+  transition: background 0.2s ease;
+}
+
+.btn:hover {
+  background: #265df2;
+}
+
+/* Footer / Analytics Section */
+.card-footer {
+  display: flex;
+  justify-content: space-around;
+  padding: 15px 10px;
+  border-top: 1px solid #f0f0f0;
+}
+
+.analytics-item {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #666;
+  font-size: 13px;
+}
+
+.analytics-item i {
+  font-size: 14px;
+}
+
